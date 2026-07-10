@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Siddhivinayak Pure Veg – Nashik's Favourite Family Restaurant</title>
+  <meta name="description" content="100% Pure Vegetarian family restaurant in Nashik, Gangapur Road. Rated 4.5★ on Justdial. Fresh daily food, North Indian cuisine, Satvik options.">
+  <meta name="keywords" content="pure veg restaurant Nashik, vegetarian food Nashik, Gangapur Road restaurant, Siddhivinayak, family dining Nashik">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Inter:wght@400;500;600;700&family=Amatic+SC:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    /* ── LOGO ── */
+    .logo img {
+      mix-blend-mode: multiply;
+      filter: drop-shadow(0 1px 3px rgba(0,0,0,0.08));
+    }
+
+    /* ── Brand overrides ── */
+    :root {
+      --accent-color: #2d6a4f;
+      --nav-hover-color: #2d6a4f;
+      --nav-dropdown-hover-color: #2d6a4f;
+      --heading-color: #3d1c02;
+    }
+
+    /* ── VEG MARK ── */
+    .veg-mark {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 18px; height: 18px;
+      border: 2px solid #2d6a4f; border-radius: 3px;
+      margin-left: 8px; flex-shrink: 0;
+    }
+    .veg-mark::after {
+      content: ''; width: 8px; height: 8px;
+      border-radius: 50%; background: #2d6a4f; display: block;
+    }
+
+    /* ── HERO badge ── */
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: #d8f3dc; color: #2d6a4f;
+      font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em;
+      text-transform: uppercase; padding: 7px 18px;
+      border-radius: 50px; margin-bottom: 20px;
+      border: 1px solid rgba(45,106,79,0.25);
+    }
+    .hero-badge-dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: #52b788; animation: heroPulse 2s ease-in-out infinite;
+    }
+    @keyframes heroPulse {
+      0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.5;transform:scale(.8)}
+    }
+
+    /* ── HERO stats strip ── */
+    .hero-stats {
+      display: flex; gap: 36px; margin-top: 40px; padding-top: 36px;
+      border-top: 1px solid rgba(45,106,79,0.15); flex-wrap: wrap;
+    }
+    .hero-stat-val {
+      font-family: 'Amatic SC', sans-serif; font-size: 2.2rem;
+      color: #3d1c02; font-weight: 700; line-height: 1;
+    }
+    .hero-stat-label {
+      font-size: 0.72rem; color: #5a5a5a; text-transform: uppercase;
+      letter-spacing: 0.07em; margin-top: 4px;
+    }
+
+    @media (max-width: 991px) {
+      .hero-dishes { display: none; }
+    }
+
+    /* ── WHY-US: green box ── */
+    .why-box { background: #2d6a4f !important; }
+    .why-box .more-btn { color: #d8f3dc; border-color: rgba(216,243,220,0.5); }
+    .why-box .more-btn:hover { background: #40916c; }
+
+    /* ── STATS section numbers ── */
+    .stats .purecounter { color: #52b788; }
+
+    /* ── MENU tabs ── */
+    .menu .nav-link.active { color: #2d6a4f !important; border-color: #2d6a4f !important; }
+    .menu .nav-link:hover { color: #2d6a4f !important; }
+    .menu .menu-item .price { color: #2d6a4f; font-weight: 700; font-size: 1.05rem; }
+
+    /* Menu emoji thumbnail substitute */
+    .menu-emoji-thumb {
+      width: 100%; height: 180px; border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 5rem; background: #f0faf4; margin-bottom: 14px;
+    }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials .testimonial-item .stars i { color: #f4a261; }
+
+    /* ── EVENTS cards ── */
+    .events .event-item { border-radius: 12px; }
+
+    /* ── BOOK A TABLE button ── */
+    .book-a-table-btn, .btn-getstarted {
+      background: #2d6a4f !important;
+      border-color: #2d6a4f !important;
+    }
+    .btn-getstarted { background: #2d6a4f; }
+    .btn-getstarted:hover { background: #40916c !important; }
+
+    /* ── CONTACT send button ── */
+    .php-email-form button[type=submit] {
+      background: #2d6a4f;
+      border-color: #2d6a4f;
+    }
+    .php-email-form button[type=submit]:hover { background: #40916c; }
+
+    /* ── FOOTER ── */
+    .footer .social-links a:hover { background: #2d6a4f; }
+
+    /* ── Book form submit ── */
+    .reservation-form-bg button[type=submit] { background: #2d6a4f !important; border-color: #2d6a4f !important; }
+
+    /* ── Section title accent ── */
+    .section-title .description-title { color: #2d6a4f; }
+
+    /* ── more-btn in why-us icon boxes ── */
+    section#why-us .icon-box i { color: #2d6a4f; }
+
+    /* ── Pulsating play btn ── */
+    .pulsating-play-btn {
+      background: radial-gradient(#2d6a4f 50%, rgba(45,106,79,0.25) 52%) !important;
+    }
+    .pulsating-play-btn::before { border-color: transparent transparent transparent #2d6a4f !important; }
+
+    /* ── Gallery / events swiper dots ── */
+    .swiper-pagination-bullet-active { background: #2d6a4f !important; }
+
+    /* ── Scroll top ── */
+    #scroll-top { background: #2d6a4f; }
+    #scroll-top:hover { background: #40916c; }
+
+    /* Online order badge */
+    .online-order-badge {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: #fff8f0; border: 1.5px solid #f4a261;
+      border-radius: 50px; padding: 8px 20px;
+      font-size: 0.82rem; color: #6b3a1f; font-weight: 500;
+      margin-top: 12px; text-decoration: none;
+    }
+    .online-order-badge:hover { background: #fff0e0; color: #6b3a1f; }
+  </style>
+
+<style>
+.menu-real-img{width:100%;height:220px;object-fit:cover;border-radius:12px;margin-bottom:15px;transition:.3s}
+.menu-item:hover .menu-real-img{transform:scale(1.04)}
+</style>
+
+<style>
+/* ═══════════════════════════════════════════
+   MOBILE FIXES — max-width: 767px
+═══════════════════════════════════════════ */
+@media (max-width: 767px) {
+
+  /* ── HEADER ── */
+  .header .logo img { height: 48px !important; }
+  .btn-getstarted { font-size: 0.75rem !important; padding: 6px 14px !important; }
+
+  /* ── HERO ── */
+  #hero { padding: 24px 0 20px !important; text-align: center; }
+  #hero h1 { font-size: 2rem !important; line-height: 1.2; }
+  #hero p { font-size: 0.9rem !important; }
+  #hero .btn-get-started, #hero .btn-watch-video {
+    font-size: 0.85rem !important; padding: 9px 18px !important;
+  }
+  #hero .d-flex.gap-3 { justify-content: center; }
+  .hero-badge { justify-content: center; display: flex; align-items: center; gap: 8px; }
+  .hero-stats { gap: 18px !important; justify-content: center; margin-top: 18px !important; padding-top: 18px !important; }
+  .hero-stat-val { font-size: 1.5rem !important; }
+  .hero-stat-label { font-size: 0.62rem !important; }
+
+  /* Show hero dish image but smaller & centered */
+  .hero-img { display: block !important; text-align: center; }
+  .hero-img img { max-width: 220px !important; margin: 0 auto 8px; display: block; }
+  #hero .order-2 { order: 1 !important; }
+  #hero .order-1 { order: 2 !important; }
+
+  /* ── SECTION TITLES ── */
+  .section-title h2 { font-size: 1.6rem !important; }
+  .section-title p { font-size: 0.9rem !important; }
+
+  /* ── ABOUT ── */
+  #about { padding: 30px 0 !important; }
+  #about .col-lg-7, #about .col-lg-5 { padding: 0 12px !important; }
+  #about img { border-radius: 10px; max-height: 220px; object-fit: cover; width: 100%; }
+  #about .content.ps-lg-5 { padding-left: 0 !important; margin-top: 16px; }
+  #about .book-a-table { text-align: center; padding: 16px !important; }
+  #about .book-a-table h3 { font-size: 1.1rem !important; }
+  #about ul { padding-left: 0; }
+  #about ul li { font-size: 0.84rem; margin-bottom: 8px; }
+  #about .fst-italic { font-size: 0.88rem !important; margin-bottom: 12px; }
+  #about p { font-size: 0.88rem !important; }
+  #about .position-relative.mt-4 { display: none; } /* hide second restaurant photo on mobile — keeps it clean */
+
+  /* ── WHY US ── */
+  .why-box { padding: 24px 20px !important; text-align: center; }
+  .why-box h3 { font-size: 1.3rem !important; }
+  .icon-box { padding: 20px 16px !important; }
+  .icon-box h4 { font-size: 1rem !important; }
+  .icon-box p { font-size: 0.85rem !important; }
+
+  /* ── STATS ── */
+  .stats { padding: 60px 0 !important; }
+  .stats-item span { font-size: 2.5rem !important; }
+  .stats-item p { font-size: 0.8rem !important; }
+
+  /* ── MENU ── */
+  #menu { padding: 40px 0 !important; }
+  .menu .nav-tabs { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; gap: 4px !important; padding-bottom: 6px; justify-content: flex-start !important; }
+  .menu .nav-tabs::-webkit-scrollbar { display: none; }
+  .menu .nav-link { white-space: nowrap; font-size: 0.82rem !important; padding: 6px 14px !important; }
+  .menu .nav-link h4 { font-size: 0.82rem !important; margin: 0; }
+  .menu-real-img { height: 180px !important; }
+  .menu-item h4 { font-size: 0.95rem !important; }
+  .menu-item .ingredients { font-size: 0.82rem !important; }
+  .menu-item .price { font-size: 0.95rem !important; }
+  .tab-header h3 { font-size: 1.4rem !important; }
+
+  /* ── EVENTS ── */
+  .events .event-item { margin-bottom: 16px; }
+  .events .event-item h3 { font-size: 1.1rem !important; }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials .testimonial-item { padding: 20px !important; }
+  .testimonials .testimonial-item p { font-size: 0.88rem !important; }
+
+  /* ── CONTACT / BOOK TABLE ── */
+  #contact { padding: 40px 0 !important; }
+  .php-email-form input, .php-email-form textarea,
+  .php-email-form select { font-size: 0.9rem !important; }
+  .reservation-form-bg { padding: 24px 16px !important; border-radius: 10px; }
+
+  /* ── FOOTER ── */
+  .footer { padding: 40px 0 20px !important; }
+  .footer .footer-about, .footer .footer-links, .footer .footer-contact {
+    margin-bottom: 24px; text-align: center;
+  }
+  .footer .social-links { justify-content: center; }
+  .footer h4 { font-size: 1rem !important; }
+  .footer p, .footer li, .footer address { font-size: 0.85rem !important; }
+  .copyright { font-size: 0.78rem !important; text-align: center; }
+}
+
+/* ── Extra small phones ── */
+@media (max-width: 400px) {
+  #hero h1 { font-size: 1.85rem !important; }
+  .menu .nav-link h4 { font-size: 0.75rem !important; }
+  .stats-item span { font-size: 2rem !important; }
+}
+</style>
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <img src="assets/img/siddhivinayak-logo.png" alt="Siddhivinayak Pure Veg" style="height: 64px; width: auto;">
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section light-background">
+      <div class="container">
+        <div class="row gy-4 justify-content-center justify-content-lg-between align-items-center">
+
+          <!-- LEFT: Text -->
+          <div class="col-lg-5 order-2 order-lg-1 d-flex flex-column justify-content-center">
+
+            <div class="hero-badge" data-aos="fade-up">
+              <div class="hero-badge-dot"></div>
+              100% Pure Vegetarian · Nashik
+            </div>
+
+            <h1 data-aos="fade-up" data-aos-delay="50">
+              Taste the<br><em>Purity</em> of<br>Nature's Finest
+            </h1>
+
+            <p data-aos="fade-up" data-aos-delay="100">
+              A beloved family restaurant in Nashik crafting wholesome, authentic vegetarian meals — fresh daily with time-honoured recipes and love.
+            </p>
+
+            <div class="d-flex gap-3 flex-wrap" data-aos="fade-up" data-aos-delay="200">
+              <a href="#menu" class="btn-get-started">Explore Menu</a>
+            </div>
+
+            <div class="hero-stats" data-aos="fade-up" data-aos-delay="300">
+              <div>
+                <div class="hero-stat-val">4.5★</div>
+                <div class="hero-stat-label">Customer Rating</div>
+              </div>
+              <div>
+                <div class="hero-stat-val">354+</div>
+                <div class="hero-stat-label">Happy Reviews</div>
+              </div>
+              <div>
+                <div class="hero-stat-val">100%</div>
+                <div class="hero-stat-label">Pure Veg</div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- RIGHT: Floating Dish Image -->
+          <div class="col-lg-6 order-1 order-lg-2 hero-img" data-aos="zoom-out" data-aos-delay="100">
+            <img src="assets/img/hero-img.png" class="img-fluid animated" alt="Delicious pure vegetarian dish">
+          </div>
+
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>About Us</h2>
+        <p><span>Our Story</span> <span class="description-title">A Nashik Family Tradition</span></p>
+      </div>
+
+      <div class="container">
+        <div class="row gy-4">
+
+          <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
+            <img src="assets/img/restaurant-1.avif" class="img-fluid mb-4" alt="Siddhivinayak Restaurant Interior">
+            <div class="book-a-table">
+              <h3>Reserve a Table</h3>
+              <p>Call us to book your table</p>
+              <a href="tel:09011108661" style="display:inline-flex;align-items:center;gap:10px;margin-top:12px;background:#2d6a4f;color:#fff;padding:12px 28px;border-radius:50px;font-size:1rem;font-weight:600;text-decoration:none;letter-spacing:0.02em;">
+                <i class="bi bi-telephone-fill"></i> 090111 08661
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="250">
+            <div class="content ps-0 ps-lg-5">
+              <p class="fst-italic">
+                Nestled in Navshya Ganapati Parisar along Gangapur Road, Siddhivinayak Pure Veg is a cherished family dining destination in the heart of Nashik.
+              </p>
+              <ul>
+                <li><i class="bi bi-check-circle-fill"></i> <span>Every dish is prepared fresh daily with hand-picked ingredients and time-honoured recipes passed down through generations.</span></li>
+                <li><i class="bi bi-check-circle-fill"></i> <span>100% Pure Vegetarian — no eggs, no meat, ever. Satvik (no onion / no garlic) options available on request.</span></li>
+                <li><i class="bi bi-check-circle-fill"></i> <span>Rated 4.5★ on Justdial with 354+ happy reviews. Family-friendly dining with warm hospitality and easy parking nearby.</span></li>
+              </ul>
+              <p>
+                We believe in serving food that nourishes both body and soul. Open Monday to Sunday, 11:00 AM – 11:15 PM, with dine-in, takeaway, and delivery via Swiggy & Zomato.
+              </p>
+
+              <div class="position-relative mt-4">
+                <img src="assets/img/restaurant-2.avif" class="img-fluid mb-3" alt="Siddhivinayak Restaurant">
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="why-us section light-background">
+      <div class="container">
+        <div class="row gy-4">
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="why-box">
+              <h3>Why Choose Siddhivinayak?</h3>
+              <p>
+                We are more than a restaurant — we are a Nashik family institution. Every plate is made with love, fresh ingredients, and decades of culinary tradition. Come taste the difference that pure food and genuine care make.
+              </p>
+              <div class="text-center">
+                <a href="#menu" class="more-btn"><span>See Our Menu</span> <i class="bi bi-chevron-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-8 d-flex align-items-stretch">
+            <div class="row gy-4" data-aos="fade-up" data-aos-delay="200">
+              <div class="col-xl-4">
+                <div class="icon-box d-flex flex-column justify-content-center align-items-center">
+                  <i class="bi bi-leaf"></i>
+                  <h4>100% Pure Vegetarian</h4>
+                  <p>No eggs, no meat — ever. Satvik (no onion / no garlic) options always available for all family members.</p>
+                </div>
+              </div>
+              <div class="col-xl-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="icon-box d-flex flex-column justify-content-center align-items-center">
+                  <i class="bi bi-star-fill"></i>
+                  <h4>4.5★ Rated on Justdial</h4>
+                  <p>354+ genuine customer reviews — trusted by families across Nashik for consistently fresh, delicious food.</p>
+                </div>
+              </div>
+              <div class="col-xl-4" data-aos="fade-up" data-aos-delay="400">
+                <div class="icon-box d-flex flex-column justify-content-center align-items-center">
+                  <i class="bi bi-house-heart"></i>
+                  <h4>Family-First Hospitality</h4>
+                  <p>Warm, personal service where the owners greet you themselves. A home-away-from-home dining experience.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section><!-- /Why Us Section -->
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats section dark-background">
+      <img src="assets/img/stats-bg.jpg" alt="" data-aos="fade-in">
+      <div class="container position-relative" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-4">
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="354" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Happy Reviews</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="30" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Menu Items</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="100" data-purecounter-duration="1" class="purecounter"></span>
+              <p>% Pure Veg</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="12" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Years Serving Nashik</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Stats Section -->
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Our Menu</h2>
+        <p><span>Fresh Daily</span> <span class="description-title">Signature Dishes</span></p>
+      </div>
+
+      <div class="container">
+
+        <ul class="nav nav-tabs d-flex justify-content-center" data-aos="fade-up" data-aos-delay="100">
+          <li class="nav-item">
+            <a class="nav-link active show" data-bs-toggle="tab" data-bs-target="#menu-starters"><h4>Starters</h4></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="tab" data-bs-target="#menu-main"><h4>Main Course</h4></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="tab" data-bs-target="#menu-dal"><h4>Dal &amp; Curry</h4></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="tab" data-bs-target="#menu-breads"><h4>Breads</h4></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="tab" data-bs-target="#menu-sweets"><h4>Sweets</h4></a>
+          </li>
+        </ul>
+
+        <div class="tab-content" data-aos="fade-up" data-aos-delay="200">
+
+          <!-- STARTERS -->
+          <div class="tab-pane fade active show" id="menu-starters">
+            <div class="tab-header text-center"><p>Menu</p><h3>Starters</h3></div>
+            <div class="row gy-5">
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/paneer-tikka.jpg" class="menu-real-img img-fluid" alt="Paneer Tikka">
+                <h4>Paneer Tikka <span class="veg-mark"></span></h4>
+                <p class="ingredients">Char-grilled cottage cheese marinated in spiced yogurt, served with mint chutney</p>
+                <p class="price">₹180</p>
+              </div>
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/crispy-corn.webp" class="menu-real-img img-fluid" alt="Crispy Corn">
+                <h4>Crispy Corn <span class="veg-mark"></span></h4>
+                <p class="ingredients">Golden fried corn kernels tossed with spices, lime and fresh herbs</p>
+                <p class="price">₹120</p>
+              </div>
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/veg-spring-rolls.jpg" class="menu-real-img img-fluid" alt="Veg Spring Rolls">
+                <h4>Veg Spring Rolls <span class="veg-mark"></span></h4>
+                <p class="ingredients">Golden rolls stuffed with seasoned vegetables, served with sweet chilli dip</p>
+                <p class="price">₹150</p>
+              </div>
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/hara-bhara-kebab.jpg" class="menu-real-img img-fluid" alt="Hara Bhara Kebab">
+                <h4>Hara Bhara Kebab <span class="veg-mark"></span></h4>
+                <p class="ingredients">Soft spinach and pea patties packed with fresh herbs and mild spices</p>
+                <p class="price">₹160</p>
+              </div>
+            </div>
+          </div><!-- End Starters -->
+
+          <!-- MAIN COURSE -->
+          <div class="tab-pane fade" id="menu-main">
+            <div class="tab-header text-center"><p>Menu</p><h3>Main Course</h3></div>
+            <div class="row gy-5">
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/veg-thali.jpeg" class="menu-real-img img-fluid" alt="Veg Thali">
+                <h4>Veg Thali <span class="veg-mark"></span></h4>
+                <p class="ingredients">A wholesome platter — dal, sabzi, roti, rice, salad, papad and dessert</p>
+                <p class="price">₹150</p>
+              </div>
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/kadai-paneer.jpg" class="menu-real-img img-fluid" alt="Kadai Paneer">
+                <h4>Kadai Paneer <span class="veg-mark"></span></h4>
+                <p class="ingredients">Bold kadai-spiced gravy with chunky capsicum and paneer — a crowd favourite</p>
+                <p class="price">₹195</p>
+              </div>
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/paneer-butter-masala.jpg" class="menu-real-img img-fluid" alt="Paneer Butter Masala">
+                <h4>Paneer Butter Masala <span class="veg-mark"></span></h4>
+                <p class="ingredients">Rich, velvety tomato-butter gravy with soft paneer cubes — the all-time classic</p>
+                <p class="price">₹210</p>
+              </div>
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/matar-paneer.jpg" class="menu-real-img img-fluid" alt="Matar Paneer">
+                <h4>Matar Paneer <span class="veg-mark"></span></h4>
+                <p class="ingredients">Green peas and cottage cheese simmered in a mildly spiced onion-tomato masala</p>
+                <p class="price">₹180</p>
+              </div>
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/palak-paneer.jpg" class="menu-real-img img-fluid" alt="Palak Paneer">
+                <h4>Palak Paneer <span class="veg-mark"></span></h4>
+                <p class="ingredients">Creamy pureed spinach gravy with fresh paneer cubes and a hint of cream</p>
+                <p class="price">₹185</p>
+              </div>
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/malai-kofta.webp" class="menu-real-img img-fluid" alt="Malai Kofta">
+                <h4>Malai Kofta <span class="veg-mark"></span></h4>
+                <p class="ingredients">Soft paneer and potato dumplings in a rich, mildly sweet cream-cashew gravy</p>
+                <p class="price">₹200</p>
+              </div>
+            </div>
+          </div><!-- End Main Course -->
+
+          <!-- DAL & CURRY -->
+          <div class="tab-pane fade" id="menu-dal">
+            <div class="tab-header text-center"><p>Menu</p><h3>Dal &amp; Curry</h3></div>
+            <div class="row gy-5">
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/dal-tadka.jpg" class="menu-real-img img-fluid" alt="Dal Tadka">
+                <h4>Dal Tadka <span class="veg-mark"></span></h4>
+                <p class="ingredients">Slow-cooked yellow dal with a sizzling tempering of ghee and cumin</p>
+                <p class="price">₹120</p>
+              </div>
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/dal-makhani.webp" class="menu-real-img img-fluid" alt="Dal Makhani">
+                <h4>Dal Makhani <span class="veg-mark"></span></h4>
+                <p class="ingredients">Creamy black lentils slow-simmered overnight with butter and cream</p>
+                <p class="price">₹160</p>
+              </div>
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/chana-masala.jpg" class="menu-real-img img-fluid" alt="Chana Masala">
+                <h4>Chana Masala <span class="veg-mark"></span></h4>
+                <p class="ingredients">Hearty chickpeas cooked in tangy, spiced masala with amchur and garam masala</p>
+                <p class="price">₹140</p>
+              </div>
+            </div>
+          </div><!-- End Dal & Curry -->
+
+          <!-- BREADS -->
+          <div class="tab-pane fade" id="menu-breads">
+            <div class="tab-header text-center"><p>Menu</p><h3>Breads</h3></div>
+            <div class="row gy-5">
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/butter-naan.jpg" class="menu-real-img img-fluid" alt="Butter Naan">
+                <h4>Butter Naan <span class="veg-mark"></span></h4>
+                <p class="ingredients">Soft leavened bread baked in tandoor, finished with generous fresh butter</p>
+                <p class="price">₹40</p>
+              </div>
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/garlic-naan.jpg" class="menu-real-img img-fluid" alt="Garlic Naan">
+                <h4>Garlic Naan <span class="veg-mark"></span></h4>
+                <p class="ingredients">Tandoor-baked naan topped with minced garlic, butter and fresh coriander</p>
+                <p class="price">₹50</p>
+              </div>
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/laccha-paratha.jpg" class="menu-real-img img-fluid" alt="Lachha Paratha">
+                <h4>Lachha Paratha <span class="veg-mark"></span></h4>
+                <p class="ingredients">Flaky layered whole-wheat bread with crisp, golden layers</p>
+                <p class="price">₹45</p>
+              </div>
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/missi-roti.jpg" class="menu-real-img img-fluid" alt="Missi Roti">
+                <h4>Missi Roti <span class="veg-mark"></span></h4>
+                <p class="ingredients">Rustic gram-flour flatbread seasoned with ajwain and green chillies</p>
+                <p class="price">₹35</p>
+              </div>
+            </div>
+          </div><!-- End Breads -->
+
+          <!-- SWEETS -->
+          <div class="tab-pane fade" id="menu-sweets">
+            <div class="tab-header text-center"><p>Menu</p><h3>Sweets</h3></div>
+            <div class="row gy-5">
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/gulab-jamun.jpg" class="menu-real-img img-fluid" alt="Gulab Jamun">
+                <h4>Gulab Jamun <span class="veg-mark"></span></h4>
+                <p class="ingredients">Soft milk-solid dumplings soaked in rose-cardamom sugar syrup, served warm</p>
+                <p class="price">₹60</p>
+              </div>
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/gajar-halwa.jpg" class="menu-real-img img-fluid" alt="Gajar Halwa">
+                <h4>Gajar Halwa <span class="veg-mark"></span></h4>
+                <p class="ingredients">Slow-cooked carrot pudding with khoya, sugar, ghee and topped with dry fruits</p>
+                <p class="price">₹80</p>
+              </div>
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/kheer.webp" class="menu-real-img img-fluid" alt="Kheer">
+                <h4>Kheer <span class="veg-mark"></span></h4>
+                <p class="ingredients">Classic Indian rice pudding with milk, sugar, saffron and a hint of cardamom</p>
+                <p class="price">₹70</p>
+              </div>
+              <div class="col-lg-4 menu-item">
+                <img src="assets/img/menu/jalebi.jpg" class="menu-real-img img-fluid" alt="Jalebi">
+                <h4>Jalebi <span class="veg-mark"></span></h4>
+                <p class="ingredients">Crispy spiral fritters soaked in sugar syrup — hot, fresh and irresistible</p>
+                <p class="price">₹50</p>
+              </div>
+            </div>
+          </div><!-- End Sweets -->
+
+        </div>
+
+      </div>
+    </section><!-- /Menu Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p><span>Come Visit</span> <span class="description-title">Us in Nashik</span></p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+          <div class="col-md-6">
+            <div class="info-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="200">
+              <i class="icon bi bi-geo-alt flex-shrink-0"></i>
+              <div>
+                <h3>Address</h3>
+                <p>50, Ganpati Nagar, Anandvalli, Beside Bharat Bakery, Gangapur Road, Nashik – 422013, Maharashtra</p>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=Siddhivinayak+Pure+Veg,+Gangapur+Road,+Anandvalli,+Nashik,+Maharashtra+422013" target="_blank" style="color: #2d6a4f; font-size: 0.85rem; font-weight: 600;">📍 Get Directions ↗</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="info-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="300">
+              <i class="icon bi bi-telephone flex-shrink-0"></i>
+              <div>
+                <h3>Call Us</h3>
+                <p>Call for reservations &amp; catering enquiries</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="info-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="400">
+              <i class="icon bi bi-shop flex-shrink-0"></i>
+              <div>
+                <h3>Order Online</h3>
+                <p>Available on Swiggy &amp; Zomato</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="info-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="500">
+              <i class="icon bi bi-clock flex-shrink-0"></i>
+              <div>
+                <h3>Opening Hours</h3>
+                <p><strong>Mon – Sun:</strong> 11:00 AM – 11:15 PM · Open Daily</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+    <div class="container">
+      <div class="row gy-3">
+
+        <div class="col-lg-3 col-md-6 d-flex">
+          <i class="bi bi-geo-alt icon"></i>
+          <div class="address">
+            <h4>Address</h4>
+            <p>50, Ganpati Nagar, Anandvalli</p>
+            <p>Gangapur Road, Nashik 422013</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 d-flex">
+          <i class="bi bi-telephone icon"></i>
+          <div>
+            <h4>Contact</h4>
+            <p>
+              <strong>Online:</strong> <span>Swiggy &amp; Zomato</span><br>
+              <strong>Instagram:</strong> <span>@siddhivinayak_pureveg</span><br>
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 d-flex">
+          <i class="bi bi-clock icon"></i>
+          <div>
+            <h4>Opening Hours</h4>
+            <p>
+              <strong>Mon – Sun:</strong> <span>11:00 AM – 11:15 PM</span><br>
+              <strong>Open Daily</strong>
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h4>Follow Us</h4>
+          <div class="social-links d-flex">
+            <a href="https://www.instagram.com/siddhivinayak_pureveg/" target="_blank" class="instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+          </div>
+          <div class="mt-3" style="font-size:0.82rem; color: rgba(255,255,255,0.6);">
+            🌿 Pure food. Pure love. Pure Nashik.
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Siddhivinayak Pure Veg Family Restaurant</strong> <span>· All Rights Reserved</span></p>
+      <div class="credits">
+        Made with 💚 in Nashik &nbsp;|&nbsp; Designed with <a href="https://bootstrapmade.com/">BootstrapMade</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
